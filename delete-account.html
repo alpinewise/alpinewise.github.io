@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your AlpineWise account</title>
+  <meta name="description" content="How to delete your AlpineWise account, what it deletes, and what stays.">
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --text: #1d2420;
+      --muted: #56605a;
+      --accent: #2e6f4a;
+      --line: #dfe4dd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121614;
+        --surface: #1a201d;
+        --text: #e8ece9;
+        --muted: #a3ada6;
+        --accent: #7cc49b;
+        --line: #2b332e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 1.2em; }
+    .lead { color: var(--muted); margin-bottom: 32px; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .contact { border-color: var(--accent); }
+    .email { font-size: 1.15rem; font-weight: 600; }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: 0.9rem; margin-top: 32px; }
+    ol { padding-left: 1.2em; }
+    li { margin-bottom: 6px; }
+    .button {
+      display: inline-block;
+      margin: 4px 0 10px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--surface);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">← AlpineWise Support</a></p>
+
+    <h1>Delete your AlpineWise account</h1>
+    <p class="lead">AlpineWise is operated by Jian Fang. This page is how you ask for an AlpineWise account to be deleted, with or without the app installed. AlpineWise is the app with the package name <code>ai.alpinewise.app</code>.</p>
+
+    <section class="contact">
+      <h2>Ask us to delete it</h2>
+      <p>Email us from the address on your account, so we can match the request without asking you for anything else:</p>
+      <p><a class="button" href="mailto:alpinewise.ai@gmail.com?subject=Delete%20my%20AlpineWise%20account&amp;body=Please%20delete%20the%20AlpineWise%20account%20for%3A%0A%0AAccount%20email%3A%20">Delete my account</a></p>
+      <p>If the button does not open your mail app, write to <a class="email" href="mailto:alpinewise.ai@gmail.com">alpinewise.ai@gmail.com</a> with the subject “Delete my AlpineWise account” and the email address you sign in with. We answer within two working days.</p>
+    </section>
+
+    <section>
+      <h2>Or delete it in the Android app</h2>
+      <ol>
+        <li>Open AlpineWise and sign in.</li>
+        <li>Open <strong>Settings</strong>, then <strong>Delete account</strong>.</li>
+        <li>Type <code>DELETE</code> to confirm, then tap <strong>Delete account</strong>.</li>
+      </ol>
+      <p>That runs immediately and cannot be undone.</p>
+    </section>
+
+    <section>
+      <h2>What is deleted</h2>
+      <ul>
+        <li>Your account, the email address it signs in with, and the linked Auth0 sign-in.</li>
+        <li>Your profile: display name and experience level.</li>
+        <li>Every trip plan, saved trip and planning-history entry, with the route, area, dates, times and preferences you entered to make them.</li>
+        <li>The follow-up questions you asked about a plan, and their answers.</li>
+        <li>Your GPS tracks, the places you follow and the recommendations built from your history.</li>
+        <li>Community content, if you used the iOS app's community features: posts, replies, photos, follows, blocks, reports and notification settings. A post other climbers replied to stays as a placeholder with no name and no text, so their replies still read.</li>
+        <li>Your browser sessions with the service are ended.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What stays, and for how long</h2>
+      <ul>
+        <li><strong>Backups</strong> are kept for about five weeks. Something you delete can stay in one until it expires, and if a backup is restored your deletion is applied again.</li>
+        <li><strong>Crash reports</strong> already sent to Sentry carry no account ID and no email — a report holds the crash, the app version and the device model — and expire on Sentry's schedule for the plan in use: 30 days on the free plan, up to 90 days on a paid one.</li>
+        <li><strong>Your feedback on plans</strong> stays as a rating per route, with no comment and no link to you.</li>
+        <li><strong>Accepted corrections and contributed tracks</strong> stay in the route catalog without your name.</li>
+        <li><strong>Server logs</strong> record an IP address and each request's path, to keep the service running and secure.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How long it takes</h2>
+      <p>In the Android app, at once: the account, its plans and its history go in a single transaction, and the Auth0 sign-in account is removed by a queued job right after. A request sent from this page is answered within two working days and runs that same deletion when it is actioned.</p>
+    </section>
+
+    <section>
+      <h2>Signing out is not deletion</h2>
+      <p>Signing out or removing the app leaves your account and its plans in place. Only the steps on this page delete them.</p>
+    </section>
+
+    <footer>AlpineWise · Jian Fang · <a href="mailto:alpinewise.ai@gmail.com">alpinewise.ai@gmail.com</a> · <a href="privacy.html">Privacy policy</a></footer>
+  </main>
+</body>
+</html>
